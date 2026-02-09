@@ -1,0 +1,5 @@
+{
+  "name": "AlgoTutor Pro",
+  "description": "An interactive DSA visualization and tutoring platform that breaks down complex LeetCode problems into intuitive, step-by-step visual explanations using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
